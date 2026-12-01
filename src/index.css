@@ -1,0 +1,175 @@
+@import "tailwindcss";
+
+html,
+body {
+  max-width: 100%;
+  overflow-x: hidden;
+  scroll-behavior: smooth;
+}
+/* Fade In / Fade Out */
+
+/* Fade In / Fade Out */
+
+.fade-effect {
+  opacity: 1;
+  transition: opacity 0.8s ease-in-out;
+}
+
+.fade-effect.show {
+  opacity: 1;
+}
+
+.fade-effect:not(.show) {
+  opacity: 0;
+}
+/* SOCIAL DOCK ANIMATION */
+
+.dock-icon {
+  transform-origin: center bottom;
+  transition: transform 300ms ease;
+}
+
+.dock-icon:hover {
+  z-index: 10;
+  transform: scale(1.10) translateY(-8px);
+}
+
+/* Nearby icons also slightly enlarge */
+
+.dock-icon:hover + li .dock-icon {
+  transform: scale(1.10) translateY(-4px);
+}
+
+li:has(.dock-icon:hover) + li .dock-icon {
+  transform: scale(1.10) translateY(-4px);
+}
+
+
+
+/* Hero Section */
+/* DEFAULT STATE */
+
+.animate-left,
+.animate-right {
+  opacity: 0;
+  transition: opacity 1s ease, transform 1s ease;
+}
+
+/* LEFT SIDE ANIMATION */
+
+.animate-left {
+  transform: translateX(-150px);
+}
+
+/* RIGHT SIDE ANIMATION */
+
+.animate-right {
+  transform: translateX(200px);
+}
+
+/* SHOW ANIMATION */
+
+.animate-left.show,
+.animate-right.show {
+  opacity: 1;
+  transform: translateX(0);
+}
+
+/* SHIMMER ANIMATION */
+
+@keyframes shimmer {
+  100% {
+    transform: translateX(300%);
+  }
+}
+/* DEFAULT STATE */
+
+.animate-left,
+.animate-right {
+  opacity: 0;
+}
+
+/* SHOW ANIMATION */
+
+.animate-left.show {
+  animation: slideFromLeft 1s ease-out forwards;
+}
+
+.animate-right.show {
+  animation: slideFromRight 1s ease-out forwards;
+}
+
+/* SHIMMER ANIMATION */
+
+@keyframes shimmer {
+  100% {
+    transform: translateX(300%);
+  }
+}
+
+.animate-shimmer {
+  animation: shimmer 2.5s infinite;
+}
+
+
+
+/* KINETIC TEXT CURSOR EFFECT */
+
+.kinetic-letter {
+  transition:
+    transform 120ms ease-out,
+    font-weight 120ms ease-out;
+  transform-origin: center bottom;
+  will-change: transform;
+}
+
+
+/* Skill section scrool velocity------------------ */
+
+
+/* SCROLL VELOCITY ANIMATION */
+
+.velocity-track {
+  display: flex;
+  width: max-content;
+  will-change: transform;
+}
+
+.velocity-group {
+  display: flex;
+  flex-shrink: 0;
+  width: max-content;
+  padding-right: 12px;
+}
+
+/* LEFT TO RIGHT */
+
+.velocity-right {
+  animation: velocityRight var(--velocity-duration) linear infinite;
+}
+
+/* RIGHT TO LEFT */
+
+.velocity-left {
+  animation: velocityLeft var(--velocity-duration) linear infinite;
+}
+
+@keyframes velocityRight {
+  from {
+    transform: translateX(-50%);
+  }
+
+  to {
+    transform: translateX(0);
+  }
+}
+
+@keyframes velocityLeft {
+  from {
+    transform: translateX(0);
+  }
+
+  to {
+    transform: translateX(-50%);
+  }
+}
