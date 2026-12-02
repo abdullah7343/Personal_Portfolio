@@ -92,7 +92,7 @@ useEffect(() => {
 
       <section
         id="hero_section"
-        className="min-h-screen w-full max-w-full box-border theme-section relative isolate overflow-hidden flex flex-col lg:flex-row items-center justify-center pt-24 lg:pt-20 px-4 sm:px-8 md:px-12 lg:px-20 gap-6 lg:gap-0 bg-[#232F49]"
+        className="min-h-screen w-full max-w-full box-border theme-section relative isolate overflow-hidden flex flex-col lg:flex-row items-center justify-center pt-24 lg:pt-20 px-4 sm:px-8 sm:py-20 md:px-12 lg:px-20 gap-6 lg:gap-0 bg-[#232F49]"
       >
         {/* PARTICLES BACKGROUND */}
 
