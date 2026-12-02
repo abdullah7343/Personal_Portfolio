@@ -657,7 +657,7 @@ useEffect(() => {
         </div>
 
         {/* Button */}
-        <div className="flex justify-start">
+        <div className="flex justify-start pt-3">
           <ShimmerButton type="submit" disabled={sending} className="bg-[#B2192B] text-white hover:bg-[#F99F84]">
             {sending ? "Sending..." : "Hire ME →"}
           </ShimmerButton>
