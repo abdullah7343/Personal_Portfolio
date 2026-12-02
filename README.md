@@ -1,16 +1,30 @@
-# React + Vite
+# Abdullah Aqib | Personal Portfolio
+Welcome to my personal portfolio repository.
+This project represents my personal portfolio website, designed and developed to showcase my skills, expertise, services, and work in web development and digital solutions.
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+## About the Project
+A modern and responsive portfolio website featuring a clean user interface, smooth animations, and interactive elements to present my professional profile.
 
-Currently, two official plugins are available:
+## Features
+- Modern and responsive design
+- Animated hero section
+- Skills and expertise showcase
+- Services section
+- Interactive elements and animations
+- Contact form
+- Smooth scrolling navigation
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Technologies Used
+- React
+- Vite
+- JavaScript
+- Tailwind CSS
+- Lucide React
 
-## React Compiler
+## Live Website
+https://personalportfolio-sooty-one.vercel.app/#hero_section
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Developer
+Abdullah Aqib
 
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+GitHub: [@abdullah7343](https://github.com/abdullah7343)
