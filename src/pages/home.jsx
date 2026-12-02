@@ -556,7 +556,7 @@ useEffect(() => {
 {/* Contact Section-------------------------------------- */}
 <section
   id="contact"
-  className="min-h-screen bg-[#374256] theme-section pt-32 px-6"
+  className="min-h-screen bg-[#374256] theme-section pt-32 pb-24 px-6"
 >
   <div className="max-w-6xl mx-auto">
 

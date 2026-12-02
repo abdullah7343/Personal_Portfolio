@@ -23,23 +23,52 @@ const Footer = () => {
           {/* Social Links */}
           <div className="flex items-center gap-6">
 
-            <a
-              href="https://www.linkedin.com/in/abdullah-aqib-2a56a6450/"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="text-gray-300 hover:text-[#F99F84] transition duration-300"
-            >
-              LinkedIn ↗
-            </a>
+            <ul className="flex gap-5 text-white">
 
-            <a
-              href="https://github.com/abdullah7343"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="text-gray-300 hover:text-[#F99F84] transition duration-300"
-            >
-              GitHub ↗
-            </a>
+          {/* Facebook */}
+              <li>
+                <a
+                  href="https://www.facebook.com/profile.php?id=61595386224999"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label="Facebook"
+                  className="dock-icon block"><img
+                  src="/facebook.png"
+                  alt="Facebook"
+                  className="w-10 rounded-full object-cover"/>
+                </a>
+              </li>
+
+          {/* LinkedIn */}
+              <li>
+                <a href="https://www.linkedin.com/in/abdullah-aqib-2a56a6450/" target="_blank" rel="noopener noreferrer"
+                  aria-label="LinkedIn" className="dock-icon block">
+                  <img
+                    src="/linked_in.png"
+                    alt="LinkedIn"
+                    className="w-10 rounded-full object-cover"
+                  />
+               </a>
+              </li>
+
+          {/* GitHub */}
+              <li>
+                <a
+                href="https://github.com/abdullah7343"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="GitHub"
+                className="dock-icon block"
+                >
+                <img
+                  src="/Git.jpeg"
+                  alt="GitHub"
+                  className="w-10 rounded-full object-cover"
+                />
+                </a>
+              </li>
+
+            </ul>
 
           </div>
 

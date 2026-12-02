@@ -66,7 +66,7 @@ function MotionCarousel({ slides = [], loop = true }) {
       <button
         onClick={prevSlide}
         aria-label="Previous service"
-        className="absolute left-2 top-1/2 -translate-y-1/2 bg-blue-500 text-white w-11 h-11 rounded-full hover:bg-blue-700 transition duration-300 z-20"
+        className="absolute left-2 top-1/2 -translate-y-1/2 bg-[#F99F84] text-white w-11 h-11 rounded-full transition-transform  duration-300 hover:scale-110 z-20"
       >
         &#10094;
       </button>
@@ -75,7 +75,7 @@ function MotionCarousel({ slides = [], loop = true }) {
       <button
         onClick={nextSlide}
         aria-label="Next service"
-        className="absolute right-2 top-1/2 -translate-y-1/2 bg-blue-500 text-white w-11 h-11 rounded-full hover:bg-blue-700 transition duration-300 z-20"
+        className="absolute right-2 top-1/2 -translate-y-1/2 bg-[#F99F84] text-white w-11 h-11 rounded-full transition-transform  duration-300 hover:scale-110 z-20"
       >
         &#10095;
       </button>
@@ -89,7 +89,7 @@ function MotionCarousel({ slides = [], loop = true }) {
             aria-label={`Go to service ${index + 1}`}
             className={`h-2 rounded-full transition-all duration-300 ${
               currentIndex === index
-                ? "w-7 bg-blue-500"
+                ? "w-7 bg-[#F99F84]"
                 : "w-2 bg-gray-400"
             }`}
           />
