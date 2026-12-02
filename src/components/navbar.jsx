@@ -1,69 +1,57 @@
 
-
 function Navbar() {
   return (
-    <nav className="fixed top-0 left-0 w-full flex justify-between items-center px-20 py-6 bg-[#171C2F] border-b border-[#232F49] z-50">
+    <nav 
+      className="fixed top-0 left-0 w-full flex flex-wrap lg:flex-nowrap justify-between items-center px-4 sm:px-6 md:px-8 lg:px-10 xl:px-20 py-4 lg:py-6 bg-[#171C2F] border-b border-[#232F49] z-50">
 
       {/* Logo */}
       <a href="#hero_section">
-        <h1 className="text-3xl font-bold text-white tracking-wide hover:text-[#F99F84] transition-all duration-300 hover:translate-1">
+        <h1 className="text-2xl lg:text-3xl font-bold text-white tracking-wide hover:text-[#F99F84] transition-all duration-300 hover:translate-1">
           Portfolio.
         </h1>
       </a>
 
       {/* Navigation Links */}
-      <ul className="flex gap-10 text-lg text-white">
+      <ul className="flex flex-wrap justify-center gap-x-3 gap-y-2 md:gap-x-5 lg:gap-x-5 xl:gap-10 text-sm md:text-base lg:text-lg text-white order-3 basis-full lg:order-none lg:basis-auto">
 
         <li>
-          <a
-            href="#hero_section"
-            className="text-2xl hover:text-[#F99F84] hover:underline underline-offset-8 decoration-2 transition-all duration-300"
-          >
+          <a href="#hero_section"
+            className="inline-block text-base md:text-lg lg:text-xl xl:text-2xl hover:text-[#F99F84] hover:underline underline-offset-8 decoration-2 transform hover:scale-110 transition-all duration-300 ease-in-out">
             Home
           </a>
         </li>
 
         <li>
-          <a
-            href="#about_me"
-            className="text-2xl hover:text-[#F99F84] hover:underline underline-offset-8 decoration-2 transition-all duration-300"
-          >
+          <a href="#about_me"
+            className="inline-block text-base md:text-lg lg:text-xl xl:text-2xl hover:text-[#F99F84] hover:underline underline-offset-8 decoration-2 transform hover:scale-110 transition-all duration-300 ease-in-out">
             About
           </a>
         </li>
 
         <li>
-          <a
-            href="#skills"
-            className="text-2xl hover:text-[#F99F84] hover:underline underline-offset-8 decoration-2 transition-all duration-300"
-          >
+          <a href="#skills"
+            className="inline-block text-base md:text-lg lg:text-xl xl:text-2xl hover:text-[#F99F84] hover:underline underline-offset-8 decoration-2 transform hover:scale-110 transition-all duration-300 ease-in-out">
             Skills
           </a>
         </li>
 
         <li>
-          <a
-            href="#services"
-            className="text-2xl hover:text-[#F99F84] hover:underline underline-offset-8 decoration-2 transition-all duration-300"
-          >
+          <a href="#services"
+            className="inline-block text-base md:text-lg lg:text-xl xl:text-2xl hover:text-[#F99F84] hover:underline underline-offset-8 decoration-2 transform hover:scale-110 transition-all duration-300 ease-in-out">
             Services
           </a>
         </li>
 
         <li>
-          <a
-            href="#projects"
-            className="text-2xl hover:text-[#F99F84] hover:underline underline-offset-8 decoration-2 transition-all duration-300"
-          >
+          <a href="#projects"
+            className="inline-block text-base md:text-lg lg:text-xl xl:text-2xl hover:text-[#F99F84] hover:underline underline-offset-8 decoration-2 transform hover:scale-110 transition-all duration-300 ease-in-out">
             Projects
           </a>
         </li>
 
         <li>
-          <a
-            href="#contact"
-            className="text-2xl hover:text-[#F99F84] hover:underline underline-offset-8 decoration-2 transition-all duration-300"
-          >
+          <a href="#contact"
+            className="inline-block text-base md:text-lg lg:text-xl xl:text-2xl hover:text-[#F99F84] hover:underline underline-offset-8 decoration-2 transform hover:scale-110 transition-all duration-300 ease-in-out">
             Contact
           </a>
         </li>
@@ -71,8 +59,8 @@ function Navbar() {
       </ul>
 
       {/* Social Links */}
-      <div className="p-1">
-        <ul className="flex gap-5 text-white">
+      <div className="p-1 order-2 lg:order-none">
+        <ul className="flex items-center gap-3 sm:gap-4 lg:gap-5 text-white">
 
           {/* Facebook */}
           <li>
@@ -81,21 +69,29 @@ function Navbar() {
               target="_blank"
               rel="noopener noreferrer"
               aria-label="Facebook"
-              className="dock-icon block"><img
+              className="dock-icon block"
+            >
+              <img
                 src="/facebook.png"
                 alt="Facebook"
-                className="w-10 rounded-full object-cover"/>
+                className="w-7 sm:w-8 md:w-9 lg:w-10 rounded-full object-cover transition-transform duration-300 hover:scale-110"
+              />
             </a>
           </li>
 
           {/* LinkedIn */}
           <li>
-            <a href="https://www.linkedin.com/in/abdullah-aqib-2a56a6450/" target="_blank" rel="noopener noreferrer"
-              aria-label="LinkedIn" className="dock-icon block">
+            <a
+              href="https://www.linkedin.com/in/abdullah-aqib-2a56a6450/"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="LinkedIn"
+              className="dock-icon block"
+            >
               <img
                 src="/linked_in.png"
                 alt="LinkedIn"
-                className="w-10 rounded-full object-cover"
+                className="w-7 sm:w-8 md:w-9 lg:w-10 rounded-full object-cover transition-transform duration-300 hover:scale-110"
               />
             </a>
           </li>
@@ -112,7 +108,7 @@ function Navbar() {
               <img
                 src="/Git.jpeg"
                 alt="GitHub"
-                className="w-10 rounded-full object-cover"
+                className="w-7 sm:w-8 md:w-9 lg:w-10 rounded-full object-cover transition-transform duration-300 hover:scale-110"
               />
             </a>
           </li>

@@ -92,7 +92,7 @@ useEffect(() => {
 
       <section
         id="hero_section"
-        className="min-h-screen w-full max-w-full box-border theme-section relative isolate overflow-hidden flex items-center pt-20 px-20 bg-[#232F49]"
+        className="min-h-screen w-full max-w-full box-border theme-section relative isolate overflow-hidden flex flex-col lg:flex-row items-center justify-center pt-24 lg:pt-20 px-4 sm:px-8 md:px-12 lg:px-20 gap-6 lg:gap-0 bg-[#232F49]"
       >
         {/* PARTICLES BACKGROUND */}
 
@@ -100,29 +100,29 @@ useEffect(() => {
 
         {/* LEFT SIDE */}
 
-        <div className="relative z-10 p-10 w-1/2 animate-left">
+        <div className="relative z-10 p-4 sm:p-6 lg:p-10 w-full lg:w-1/2 text-center lg:text-left animate-left">
 
-          <p className="text-[#F99F84] text-7xl mb-3 font-medium">
+          <p className="text-[#F99F84] text-4xl sm:text-5xl md:text-6xl xl:text-7xl mb-3 font-medium">
             Hello, I'm
           </p>
 
-          <h1 className="heading text-[#F99F84] text-7xl font-bold mb-4">
+          <h1 className="heading text-[#F99F84] text-4xl sm:text-5xl md:text-6xl xl:text-7xl font-bold mb-4">
             <KineticText text="Abdullah Aqib." />
           </h1>
 
-          <p className="paragraph text-white my-10 text-2xl leading-relaxed">
+          <p className="paragraph text-white my-6 sm:my-8 lg:my-10 text-base sm:text-lg md:text-xl xl:text-2xl leading-relaxed">
             I help businesses stand out and grow online through strategic digital marketing and modern web development.
             From engaging social media campaigns to high-performing, responsive websites,
             I create digital experiences that drive results, enhance user engagement, and bring ideas to life.
           </p>
 
-          <a href="#contact">
-            <ShimmerButton className="mr-7  text-white">
+          <a href="#contact" className="inline-block mb-3 sm:mb-0">
+            <ShimmerButton className="mr-3 sm:mr-7 text-white">
               Get In Touch
             </ShimmerButton>
           </a>
 
-          <a href="#projects">
+          <a href="#projects" className="inline-block mb-3 sm:mb-0">
             <ShimmerButton className=" text-white">
               View Projects
             </ShimmerButton>
@@ -132,9 +132,9 @@ useEffect(() => {
 
         {/* RIGHT SIDE */}
 
-        <div className="relative z-10 p-10 w-1/2 animate-right">
+        <div className="relative z-10 p-4 sm:p-6 lg:p-10 w-full lg:w-1/2 animate-right">
 
-          <div className="w-120 h-120 mx-auto rounded-full bg-[#374256] p-2 hover:shadow-white hover:shadow-xl transition-transform duration-300 hover:scale-105">
+          <div className="w-64 h-64 sm:w-80 sm:h-80 md:w-96 md:h-96 lg:w-[min(30rem,42vw)] lg:h-[min(30rem,42vw)] mx-auto rounded-full bg-[#374256] p-2 hover:shadow-white hover:shadow-xl transition-transform duration-300 hover:scale-105">
 
             <img
               src="/my_photo.png"
@@ -152,36 +152,37 @@ useEffect(() => {
 
       <section
         id="about_me"
-        className="bg-[#374256] min-h-screen theme-section flex flex-col md:flex-row items-center pt-10 px-6 md:px-20 gap-10"
+        className="bg-[#374256] min-h-screen theme-section flex flex-col lg:flex-row items-center pt-10 px-4 sm:px-6 lg:px-20 gap-6 sm:gap-10"
       >
 
         {/* LEFT SIDE - IMAGE */}
 
-        <div className="animate-left w-full md:w-1/2 flex justify-center py-10">
+        <div className="animate-left w-full lg:w-1/2 flex justify-center py-6 sm:py-10">
 
           <img
             src="/About-photo.png"
             alt="My Picture"
-            className="w-full max-w-500px h-400px md:h-400px rounded-xl object-cover bg-[#232F49]0 hover:shadow-white transition-shadow duration-300 hover:shadow-xl"
-          />
+            className="w-full max-w-[300px] sm:max-w-[380px] md:max-w-[440px] lg:max-w-[560px] xl:max-w-[620px]
+           sm:h-72 md:h-[340px] lg:h-[440px] xl:h-[650px] rounded-xl object-cover bg-[#232F49]
+            hover:shadow-white transition-shadow duration-300 hover:shadow-xl"/>
 
         </div>
 
         {/* RIGHT SIDE - CONTENT */}
 
-        <div className="animate-right w-full md:w-1/2 py-10">
+        <div className="animate-right w-full lg:w-1/2 py-6 sm:py-10">
 
-          <h1 className="heading font-bold text-5xl text-[#F99F84] my-5">
+          <h1 className="heading font-bold text-3xl sm:text-4xl lg:text-5xl text-[#F99F84] my-5">
             <KineticText text={"About me"}/>
           </h1>
 
-          <p className="paragraph text-lg md:text-2xl py-5 text-white leading-relaxed">
+          <p className="paragraph text-base sm:text-lg lg:text-2xl py-4 sm:py-5 text-white leading-relaxed">
             I'm a Computer Science student with a passion for web development and digital marketing.
             I enjoy building modern, responsive, and user-friendly websites using HTML, CSS, JavaScript, and Tailwind CSS.
             I also work with WordPress to create and manage websites, focusing on clean designs, functionality, and smooth user experiences.
           </p>
 
-          <p className="paragraph text-lg md:text-2xl py-5 text-white leading-relaxed">
+          <p className="paragraph text-base sm:text-lg lg:text-2xl py-4 sm:py-5 text-white leading-relaxed">
             Alongside web development, I'm interested in digital marketing, including social media management, and paid advertising.
             I enjoy exploring new technologies, learning creative strategies, and finding effective ways to help businesses grow online.
             My goal is to combine technical and marketing skills to build meaningful digital experiences and deliver real value.
@@ -201,7 +202,7 @@ useEffect(() => {
 
 <section
   id="skills"
-  className="fade-effect show min-h-screen theme-section overflow-hidden pt-30 px-6 bg-[#232F49]"
+  className="fade-effect show min-h-screen theme-section overflow-hidden pt-24 sm:pt-28 lg:pt-30 pb-10 px-4 sm:px-6 bg-[#232F49]"
 >
 
   <div className="max-w-7xl mx-auto">
@@ -210,7 +211,7 @@ useEffect(() => {
 
     <div className="text-center mb-10 animate-left">
 
-      <h1 className="heading text-5xl text-[#F99F84] font-bold">
+      <h1 className="heading text-3xl sm:text-4xl lg:text-5xl text-[#F99F84] font-bold">
         <KineticText text="Skills & Expertise" />
       </h1>
 
@@ -234,7 +235,7 @@ useEffect(() => {
 
         {/* HTML */}
 
-        <div className="w-[calc((100vw-3rem)/3)] shrink-0 bg-[#374256] border border-[#374256] rounded-2xl p-6 shadow-sm hover:shadow-xl hover:-translate-y-2 transition-all duration-300">
+        <div className="w-[82vw] sm:w-[60vw] md:w-[calc((100vw-3rem)/2)] lg:w-[calc((100vw-3rem)/3)] shrink-0 bg-[#374256] border border-[#374256] rounded-2xl p-4 sm:p-6 shadow-sm hover:shadow-xl hover:-translate-y-2 transition-all duration-300">
 
           <div className="w-16 h-16 bg-[#232F49] rounded-xl flex items-center justify-center mb-5">
             <Code size={48} strokeWidth={1.8} color="#F99F84" />
@@ -250,7 +251,7 @@ useEffect(() => {
 
         {/* CSS */}
 
-        <div className="w-[calc((100vw-3rem)/3)] shrink-0 bg-[#374256] border border-[#374256] rounded-2xl p-6 shadow-sm hover:shadow-xl hover:-translate-y-2 transition-all duration-300">
+        <div className="w-[82vw] sm:w-[60vw] md:w-[calc((100vw-3rem)/2)] lg:w-[calc((100vw-3rem)/3)] shrink-0 bg-[#374256] border border-[#374256] rounded-2xl p-4 sm:p-6 shadow-sm hover:shadow-xl hover:-translate-y-2 transition-all duration-300">
 
           <div className="w-16 h-16 bg-[#232F49] rounded-xl flex items-center justify-center mb-5">
             <Palette size={48} strokeWidth={1.8} color="#F99F84" />
@@ -266,7 +267,7 @@ useEffect(() => {
 
         {/* JAVASCRIPT */}
 
-        <div className="w-[calc((100vw-3rem)/3)] shrink-0 bg-[#374256] border border-[#374256] rounded-2xl p-6 shadow-sm hover:shadow-xl hover:-translate-y-2 transition-all duration-300">
+        <div className="w-[82vw] sm:w-[60vw] md:w-[calc((100vw-3rem)/2)] lg:w-[calc((100vw-3rem)/3)] shrink-0 bg-[#374256] border border-[#374256] rounded-2xl p-4 sm:p-6 shadow-sm hover:shadow-xl hover:-translate-y-2 transition-all duration-300">
 
           <div className="w-16 h-16 bg-[#232F49] rounded-xl flex items-center justify-center mb-5">
             <FileCode2 size={48} strokeWidth={1.8} color="#F99F84" />
@@ -282,7 +283,7 @@ useEffect(() => {
 
         {/* TAILWIND */}
 
-        <div className="w-[calc((100vw-3rem)/3)] shrink-0 bg-[#374256] border border-[#374256] rounded-2xl p-6 shadow-sm hover:shadow-xl hover:-translate-y-2 transition-all duration-300">
+        <div className="w-[82vw] sm:w-[60vw] md:w-[calc((100vw-3rem)/2)] lg:w-[calc((100vw-3rem)/3)] shrink-0 bg-[#374256] border border-[#374256] rounded-2xl p-4 sm:p-6 shadow-sm hover:shadow-xl hover:-translate-y-2 transition-all duration-300">
 
           <div className="w-16 h-16 bg-[#232F49] rounded-xl flex items-center justify-center mb-5">
             <Wind size={48} strokeWidth={1.8} color="#F99F84" />
@@ -312,7 +313,7 @@ useEffect(() => {
 
         {/* META ADS */}
 
-        <div className="w-[calc((100vw-3rem)/3)] shrink-0 bg-[#374256] border border-[#374256] rounded-2xl p-6 shadow-sm hover:shadow-xl hover:-translate-y-2 transition-all duration-300">
+        <div className="w-[82vw] sm:w-[60vw] md:w-[calc((100vw-3rem)/2)] lg:w-[calc((100vw-3rem)/3)] shrink-0 bg-[#374256] border border-[#374256] rounded-2xl p-4 sm:p-6 shadow-sm hover:shadow-xl hover:-translate-y-2 transition-all duration-300">
 
           <div className="w-16 h-16 bg-[#232F49] rounded-xl flex items-center justify-center mb-5">
             <Target size={48} strokeWidth={1.8} color="#F99F84" />
@@ -328,7 +329,7 @@ useEffect(() => {
 
         {/* TIKTOK ADS */}
 
-        <div className="w-[calc((100vw-3rem)/3)] shrink-0 bg-[#374256] border border-[#374256] rounded-2xl p-6 shadow-sm hover:shadow-xl hover:-translate-y-2 transition-all duration-300">
+        <div className="w-[82vw] sm:w-[60vw] md:w-[calc((100vw-3rem)/2)] lg:w-[calc((100vw-3rem)/3)] shrink-0 bg-[#374256] border border-[#374256] rounded-2xl p-4 sm:p-6 shadow-sm hover:shadow-xl hover:-translate-y-2 transition-all duration-300">
 
           <div className="w-16 h-16 bg-[#232F49] rounded-xl flex items-center justify-center mb-5">
             <Video size={48} strokeWidth={1.8} color="#F99F84" />
@@ -344,7 +345,7 @@ useEffect(() => {
 
         {/* GOOGLE ADS */}
 
-        <div className="w-[calc((100vw-3rem)/3)] shrink-0 bg-[#374256] border border-[#374256] rounded-2xl p-6 shadow-sm hover:shadow-xl hover:-translate-y-2 transition-all duration-300">
+        <div className="w-[82vw] sm:w-[60vw] md:w-[calc((100vw-3rem)/2)] lg:w-[calc((100vw-3rem)/3)] shrink-0 bg-[#374256] border border-[#374256] rounded-2xl p-4 sm:p-6 shadow-sm hover:shadow-xl hover:-translate-y-2 transition-all duration-300">
 
           <div className="w-16 h-16 bg-[#232F49] rounded-xl flex items-center justify-center mb-5">
             <ChartNoAxesCombined size={48} strokeWidth={1.8} color="#F99F84" />
@@ -360,7 +361,7 @@ useEffect(() => {
 
         {/* WORDPRESS */}
 
-        <div className="w-[calc((100vw-3rem)/3)] shrink-0 bg-[#374256] border border-[#374256] rounded-2xl p-6 shadow-sm hover:shadow-xl hover:-translate-y-2 transition-all duration-300">
+        <div className="w-[82vw] sm:w-[60vw] md:w-[calc((100vw-3rem)/2)] lg:w-[calc((100vw-3rem)/3)] shrink-0 bg-[#374256] border border-[#374256] rounded-2xl p-4 sm:p-6 shadow-sm hover:shadow-xl hover:-translate-y-2 transition-all duration-300">
 
           <div className="w-16 h-16 bg-[#232F49] rounded-xl flex items-center justify-center mb-5">
             <Globe size={48} strokeWidth={1.8} color="#F99F84" />
@@ -390,13 +391,13 @@ useEffect(() => {
 
 <section
   id="services"
-  className="min-h-screen bg-[#374256] theme-section pt-30 pb-16 px-6">
+  className="min-h-screen bg-[#374256] theme-section pt-24 sm:pt-28 lg:pt-30 pb-16 px-4 sm:px-6">
   <div className="max-w-7xl mx-auto">
 
     {/* HEADING */}
     <div className=" animate-left text-center mb-10">
 
-      <h1 className="heading text-5xl text-[#F99F84] font-bold">
+      <h1 className="heading text-3xl sm:text-4xl lg:text-5xl text-[#F99F84] font-bold">
         < KineticText text={"Services"}/>
       </h1>
 
@@ -410,7 +411,7 @@ useEffect(() => {
       loop={true}
       slides={[
         /* CARD 1 */
-        <div className="service-card bg-[#232F49] p-7 rounded-2xl shadow-md transition-all duration-500 hover:-translate-y-2 hover:shadow-xl">
+        <div className="service-card bg-[#232F49] p-5 sm:p-7 rounded-2xl shadow-md transition-all duration-500 hover:-translate-y-2 hover:shadow-xl">
           <div className="mb-5">
             <Globe size={48} strokeWidth={1.8} color="#F99F84" />
           </div>
@@ -427,7 +428,7 @@ useEffect(() => {
         </div>,
 
         /* CARD 2 */
-        <div className="service-card bg-[#232F49] p-7 rounded-2xl shadow-md transition-all duration-500 hover:-translate-y-2 hover:shadow-xl">
+        <div className="service-card bg-[#232F49] p-5 sm:p-7 rounded-2xl shadow-md transition-all duration-500 hover:-translate-y-2 hover:shadow-xl">
           <div className="mb-5">
             <Megaphone size={48} strokeWidth={1.8} color="#F99F84" />
           </div>
@@ -442,7 +443,7 @@ useEffect(() => {
         </div>,
 
         /* CARD 3 */
-        <div className="service-card bg-[#232F49] p-7 rounded-2xl shadow-md transition-all duration-500 hover:-translate-y-2 hover:shadow-xl">
+        <div className="service-card bg-[#232F49] p-5 sm:p-7 rounded-2xl shadow-md transition-all duration-500 hover:-translate-y-2 hover:shadow-xl">
           <div className="mb-5">
             <UsersRound size={48} strokeWidth={1.8} color="#F99F84" />
           </div>
@@ -457,7 +458,7 @@ useEffect(() => {
         </div>,
 
         /* CARD 4 */
-        <div className="service-card bg-[#232F49] p-7 rounded-2xl shadow-md transition-all duration-500 hover:-translate-y-2 hover:shadow-xl">
+        <div className="service-card bg-[#232F49] p-5 sm:p-7 rounded-2xl shadow-md transition-all duration-500 hover:-translate-y-2 hover:shadow-xl">
           <div className="mb-5">
             <Target size={48} strokeWidth={1.8} color="#F99F84" />
           </div>
@@ -472,7 +473,7 @@ useEffect(() => {
         </div>,
 
         /* CARD 5 */
-        <div className="service-card bg-[#232F49] p-7 rounded-2xl shadow-md transition-all duration-500 hover:-translate-y-2 hover:shadow-xl">
+        <div className="service-card bg-[#232F49] p-5 sm:p-7 rounded-2xl shadow-md transition-all duration-500 hover:-translate-y-2 hover:shadow-xl">
           <div className="mb-5">
             <Settings size={48} strokeWidth={1.8} color="#F99F84" />
           </div>
@@ -489,7 +490,7 @@ useEffect(() => {
         </div>,
 
         /* CARD 6 */
-        <div className="service-card bg-[#232F49] p-7 rounded-2xl shadow-md transition-all duration-500 hover:-translate-y-2 hover:shadow-xl">
+        <div className="service-card bg-[#232F49] p-5 sm:p-7 rounded-2xl shadow-md transition-all duration-500 hover:-translate-y-2 hover:shadow-xl">
           <div className="mb-5">
             <ChartNoAxesCombined size={48} strokeWidth={1.8} color="#F99F84" />
           </div>
@@ -515,11 +516,11 @@ useEffect(() => {
 {/* Projects Section */}
 <section
   id="projects"
-  className="fade-in-out show min-h-screen theme-section justify-center px-6 md:px-12 lg:px-20 pt-30 pb-16 bg-[#232F49]"
+  className="fade-in-out show min-h-screen theme-section justify-center px-4 sm:px-6 md:px-12 lg:px-20 pt-24 sm:pt-28 lg:pt-30 pb-16 bg-[#232F49]"
 >
   {/* Heading */}
   <div className="text-center mb-12">
-    <h2 className=" animate-left text-4xl font-bold text-[#F99F84] heading">
+    <h2 className="animate-left text-3xl sm:text-4xl font-bold text-[#F99F84] heading">
       <KineticText text={"My Projects"}/>
     </h2>
 
@@ -556,14 +557,14 @@ useEffect(() => {
 {/* Contact Section-------------------------------------- */}
 <section
   id="contact"
-  className="min-h-screen bg-[#374256] theme-section pt-32 pb-24 px-6"
+  className="min-h-screen bg-[#374256] theme-section pt-24 sm:pt-28 lg:pt-32 pb-16 sm:pb-24 px-4 sm:px-6"
 >
   <div className="max-w-6xl mx-auto">
 
     {/* CENTER HEADING */}
     <div className="text-center mb-16 animate-left">
 
-      <h1 className=" animate-left text-[#F99F84] heading flex gap-2 justify-center text-5xl font-bold mb-5">
+      <h1 className="animate-left text-[#F99F84] heading flex flex-wrap gap-2 justify-center text-3xl sm:text-4xl lg:text-5xl font-bold mb-5">
         <KineticText text={"Have a project in mind? Let’s build it."} />        
       </h1>
 
@@ -575,7 +576,7 @@ useEffect(() => {
     </div>
 
     {/* MAIN CONTENT */}
-    <div className="grid grid-cols-1 md:grid-cols-2 gap-40 items-center">
+    <div className="grid grid-cols-1 md:grid-cols-2 gap-10 lg:gap-16 xl:gap-40 items-center">
 
       {/* LEFT SIDE: FIELDS */}
       <form ref={formRef} onSubmit={sendEmail} className="animate-left text-white">
@@ -668,7 +669,7 @@ useEffect(() => {
       </form>
 
       {/* RIGHT SIDE: SIMPLE CONTACT INFO */}
-      <div className="animate-right text-white md:pl-12 space-y-12">
+      <div className="animate-right text-white md:pl-6 lg:pl-12 space-y-8 sm:space-y-12">
 
         {/* Email */}
         <div>
