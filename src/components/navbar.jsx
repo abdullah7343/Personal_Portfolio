@@ -12,7 +12,7 @@ function Navbar() {
       </a>
 
       {/* Navigation Links */}
-      <ul className="flex flex-wrap justify-center gap-x-3 gap-y-2 md:gap-x-5 lg:gap-x-5 xl:gap-10 text-sm md:text-base lg:text-lg text-white order-3 basis-full lg:order-none lg:basis-auto">
+      <ul className=" flex flex-nowrap whitespace-nowrap justify-center gap-x-2 sm:gap-x-3 lg:gap-x-5 xl:gap-10 text-xs sm:text-sm md:text-base lg:text-lg text-white order-3 basis-full lg:order-none lg:basis-auto overflow-x-auto">
 
         <li>
           <a href="#hero_section"

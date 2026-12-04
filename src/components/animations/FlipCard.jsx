@@ -1,8 +1,26 @@
 
+import { useState } from "react";
+
 function FlipCard({ image, title, description, github, live }) {
+  const [isFlipped, setIsFlipped] = useState(false);
+
   return (
-    <div className="group w-full h-[480px] [perspective:1000px] overflow-hidden">
-      <div className="relative w-full h-full transition-transform duration-700 ease-in-out [transform-style:preserve-3d] group-hover:[transform:rotateY(180deg)] [will-change:transform]">
+    <div
+      className="group w-full h-[480px] [perspective:1000px] overflow-hidden"
+      onClick={(e) => {
+        if (
+          window.matchMedia("(hover: none)").matches &&
+          !e.target.closest("a")
+        ) {
+          setIsFlipped((prev) => !prev);
+        }
+      }}
+    >
+      <div
+        className={`relative w-full h-full transition-transform duration-700 ease-in-out [transform-style:preserve-3d] [@media(hover:hover)]:group-hover:[transform:rotateY(180deg)] [will-change:transform] ${
+          isFlipped ? "[transform:rotateY(180deg)]" : ""
+        }`}
+      >
 
         {/* Front Side */}
         <div className="absolute inset-0 overflow-hidden rounded-3xl shadow-lg [backface-visibility:hidden]">
@@ -20,7 +38,7 @@ function FlipCard({ image, title, description, github, live }) {
         </div>
 
         {/* Back Side */}
-        <div className="absolute inset-0 flex flex-col justify-center items-center text-center gap-5 p-8 rounded-3xl bg-[#000000]  text-white [transform:rotateY(180deg)] [backface-visibility:hidden]">
+        <div className="absolute inset-0 flex flex-col justify-center items-center text-center gap-5 p-8 rounded-3xl bg-[#000000] text-white [transform:rotateY(180deg)] [backface-visibility:hidden]">
 
           <h3 className="text-2xl font-bold">
             {title}
@@ -38,7 +56,7 @@ function FlipCard({ image, title, description, github, live }) {
               href="https://github.com/abdullah7343"
               target="_blank"
               rel="noopener noreferrer"
-              className="flex items-center gap-2 hover:text-[#F99F84]  transition-colors duration-300"
+              className="flex items-center gap-2 hover:text-[#F99F84] transition-colors duration-300"
             >
               <svg
                 viewBox="0 0 24 24"
@@ -55,7 +73,7 @@ function FlipCard({ image, title, description, github, live }) {
               href={live}
               target="_blank"
               rel="noopener noreferrer"
-              className="flex items-center gap-2 hover:text-[#F99F84]  transition-colors duration-300"
+              className="flex items-center gap-2 hover:text-[#F99F84] transition-colors duration-300"
             >
               <span className="text-xl">↗</span>
               Live Demo
