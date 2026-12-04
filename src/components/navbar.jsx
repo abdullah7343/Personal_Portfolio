@@ -2,7 +2,7 @@
 function Navbar() {
   return (
     <nav 
-      className="fixed top-0 left-0 w-full flex flex-wrap lg:flex-nowrap justify-between items-center px-4 sm:px-6 md:px-8 lg:px-10 xl:px-20 py-4 lg:py-6 bg-[#171C2F] border-b border-[#232F49] z-50">
+      className="fixed top-0 left-0 w-full flex flex-wrap lg:flex-nowrap justify-between items-center px-4 sm:px-3 md:px-8 lg:px-10 xl:px-20 py-4 lg:py-6 bg-[#171C2F] border-b border-[#232F49] z-50">
 
       {/* Logo */}
       <a href="#hero_section">
