@@ -12,8 +12,8 @@ function Navbar() {
       </a>
 
       {/* Navigation Links */}
-      <ul className=" flex flex-nowrap whitespace-nowrap justify-center gap-x-2 sm:gap-x-3 lg:gap-x-5 xl:gap-10 text-xs sm:text-sm md:text-base lg:text-lg text-white order-3 basis-full lg:order-none lg:basis-auto overflow-x-auto">
-
+      <ul className="flex flex-nowrap whitespace-nowrap justify-center items-center gap-x-2 sm:gap-x-3 md:gap-x-5 xl:gap-x-10 text-xs
+               sm:text-sm md:text-base lg:text-lg text-white order-3 w-full min-w-0 lg:order-none lg:w-auto">
         <li>
           <a href="#hero_section"
             className="inline-block text-base md:text-lg lg:text-xl xl:text-2xl hover:text-[#F99F84] hover:underline underline-offset-8 decoration-2 transform hover:scale-110 transition-all duration-300 ease-in-out">
